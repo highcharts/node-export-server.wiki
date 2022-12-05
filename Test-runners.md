@@ -21,7 +21,7 @@ This script simulates CLI export by creating a child process that spawns a shell
 * File: `http_test_runner.js`
 * Command: `yarn http-tests | npm run http-tests`
 
-This script sends POST requests by executing CURL commands to a previously enabled HTTP server. The acceptable options for the payload can be found in the [HTTP Server](https://github.com/highcharts/node-export-server/tree/fix/readme-and-wiki-update#http-server) section.
+This script sends POST requests by executing CURL (needs to be installed) commands to a previously enabled HTTP server. The acceptable options for the payload can be found in the [HTTP Server](https://github.com/highcharts/node-export-server/tree/fix/readme-and-wiki-update#http-server) section.
 
 ### NodeJS module
 * Folder: `/tests/node`
