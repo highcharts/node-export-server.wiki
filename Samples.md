@@ -26,7 +26,7 @@ The HTTP request examples require the server to be enabled. This can be done wit
 * **request_infile.json**: `curl -H "Content-Type: application/json" -X POST --data-binary "@samples/http/request_infile.json" 127.0.0.1:7801 -o samples/http/request_infile.png`
 * **request_svg.json**: `curl -H "Content-Type: application/json" -X POST --data-binary "@samples/http/request_svg.json" 127.0.0.1:7801 -o samples/http/request_svg.png`
 
-## Node.js Module
+## Node.js module
 
 The Node.js module examples show how to export charts using the available API.
 
